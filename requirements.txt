@@ -1,0 +1,6 @@
+groq
+elevenlabs
+sounddevice
+numpy
+scipy
+python-dotenv
